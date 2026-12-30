@@ -1,0 +1,6 @@
+{
+  "name": "CricketMotion AI",
+  "description": "AI Cricket Video Creator studio with photo-to-video workflows, Gemini prompt studio, 100+ cricket templates, VFX effects, timeline editor, and cloud projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

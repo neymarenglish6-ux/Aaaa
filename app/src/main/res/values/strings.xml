@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">CricketMotion AI</string>
+    <string name="tagline">Upload Photo. Create Cricket Magic.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_templates">Templates</string>
+    <string name="nav_editor">Editor</string>
+    <string name="nav_studio">Studio</string>
+    <string name="notice_ai_sample_mode">Sample Mode · Live Gemini AI requires Firebase AI Logic</string>
+    <string name="notice_video_provider_missing">Video render API not connected. Saved as a studio draft without faking video output.</string>
+    <string name="notice_cloud_auth_offline">Cloud sync &amp; Google Sign-In require Firebase. Running in local Guest Studio mode.</string>
+    <string name="notice_synthetic_media">AI-generated player scenes are synthetic. Use authorized assets only.</string>
+    <string name="cd_hero_stadium">Night cricket stadium flooded with electric blue and neon green lights</string>
+    <string name="cd_batter_preview">Cricket batter silhouette with motion trails</string>
+    <string name="cd_ball_vfx">Cricket ball with lightning and ember effects</string>
+    <string name="cd_studio_pitch">Aerial illuminated cricket pitch</string>
+    <string name="cd_uploaded_photo">Uploaded cricket player photo preview</string>
+</resources>
